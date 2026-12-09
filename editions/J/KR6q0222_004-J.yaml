@@ -8,24 +8,24 @@ body:
   hash: sha256:aef37835e47ef8644576d2266a18014b87d5db0f5cacc7c6eab36dfe6cd306f2
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 解惑編卷下之上, id: KR6q0222_J_2a-juan-start, juan_n: 2a, jhead: 解惑編卷下之上}
-  - {type: 其他, offset: 14, content: 歐陽修, id: KR6q0222_J_2a-mulu-1, level: '1'}
-  - {type: 其他, offset: 1504, content: 周惇頤, id: KR6q0222_J_2a-mulu-2, level: '1'}
-  - {type: 其他, offset: 2194, content: 程顥, id: KR6q0222_J_2a-mulu-3, level: '1'}
-  - {type: 其他, offset: 2663, content: 杜衍, id: KR6q0222_J_2a-mulu-4, level: '1'}
-  - {type: 其他, offset: 2831, content: 李遵勗, id: KR6q0222_J_2a-mulu-5, level: '1'}
-  - {type: 其他, offset: 2960, content: 李覯, id: KR6q0222_J_2a-mulu-6, level: '1'}
-  - {type: 其他, offset: 3154, content: 劉安世, id: KR6q0222_J_2a-mulu-7, level: '1'}
-  - {type: 其他, offset: 3313, content: 護法論, id: KR6q0222_J_2a-mulu-8, level: '1'}
-  - {type: 其他, offset: 5553, content: 王十朋, id: KR6q0222_J_2a-mulu-9, level: '1'}
-  - {type: 其他, offset: 5673, content: 朱熹, id: KR6q0222_J_2a-mulu-10, level: '1'}
-  - {type: 序, offset: 6762, content: 屏山李居士鳴道集說序, id: KR6q0222_J_2a-mulu-11, level: '1'}
-  - {type: 其他, offset: 7327, content: 三教平心論, id: KR6q0222_J_2a-mulu-12, level: '1'}
-  - {type: 其他, offset: 10657, content: 元世祖, id: KR6q0222_J_2a-mulu-13, level: '1'}
-  - {type: 其他, offset: 11563, content: 成宗, id: KR6q0222_J_2a-mulu-14, level: '1'}
-  - {type: 其他, offset: 11847, content: 王磐, id: KR6q0222_J_2a-mulu-15, level: '1'}
-  - {type: 其他, offset: 15746, content: 趙孟頫, id: KR6q0222_J_2a-mulu-16, level: '1'}
-  - {type: 其他, offset: 15976, content: 胡長孺, id: KR6q0222_J_2a-mulu-17, level: '1'}
-  - {type: 其他, offset: 16138, content: 韓性, id: KR6q0222_J_2a-mulu-18, level: '1'}
+  - {type: 'cbeta:mulu', offset: 14, content: 歐陽修, id: KR6q0222_J_2a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1504, content: 周惇頤, id: KR6q0222_J_2a-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2194, content: 程顥, id: KR6q0222_J_2a-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2663, content: 杜衍, id: KR6q0222_J_2a-mulu-4, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2831, content: 李遵勗, id: KR6q0222_J_2a-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2960, content: 李覯, id: KR6q0222_J_2a-mulu-6, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3154, content: 劉安世, id: KR6q0222_J_2a-mulu-7, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3313, content: 護法論, id: KR6q0222_J_2a-mulu-8, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5553, content: 王十朋, id: KR6q0222_J_2a-mulu-9, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5673, content: 朱熹, id: KR6q0222_J_2a-mulu-10, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6762, content: 屏山李居士鳴道集說序, id: KR6q0222_J_2a-mulu-11, level: '1', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 7327, content: 三教平心論, id: KR6q0222_J_2a-mulu-12, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10657, content: 元世祖, id: KR6q0222_J_2a-mulu-13, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11563, content: 成宗, id: KR6q0222_J_2a-mulu-14, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11847, content: 王磐, id: KR6q0222_J_2a-mulu-15, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 15746, content: 趙孟頫, id: KR6q0222_J_2a-mulu-16, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 15976, content: 胡長孺, id: KR6q0222_J_2a-mulu-17, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 16138, content: 韓性, id: KR6q0222_J_2a-mulu-18, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 16326, content: 解惑編卷下之上, id: KR6q0222_J_2a-juan-end, juan_n: 2a, jhead: 解惑編卷下之上}
 metadata:
   title: 解惑篇
@@ -35,4 +35,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J35/J35nB325.xml
     old_id: J35nB325
-hash: sha256:5e12631bdd6a8e0405da43adb4a471e7d44ef73383f95d5f418041853f7f6502
+hash: sha256:a7a6459afca02a225ff988239b54a34b2af84f2613b9f7809e509fdecf366261

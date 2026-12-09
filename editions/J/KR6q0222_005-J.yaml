@@ -8,19 +8,19 @@ body:
   hash: sha256:0229fe6a46c4c562e374402295e6682c5b8cbce6415a1515bb62badc916c0b6c
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 解惑編卷下之下, id: KR6q0222_J_2b-juan-start, juan_n: 2b, jhead: 解惑編卷下之下}
-  - {type: 其他, offset: 14, content: 明太祖高皇帝, id: KR6q0222_J_2b-mulu-1, level: '1'}
-  - {type: 其他, offset: 287, content: 遊寺記, id: KR6q0222_J_2b-mulu-2, level: '1'}
-  - {type: 其他, offset: 631, content: 祭寶誌禪師文, id: KR6q0222_J_2b-mulu-3, level: '1'}
-  - {type: 其他, offset: 745, content: 維摩居士讚, id: KR6q0222_J_2b-mulu-4, level: '1'}
-  - {type: 其他, offset: 778, content: 禪海羅漢讚, id: KR6q0222_J_2b-mulu-5, level: '1'}
-  - {type: 其他, offset: 2430, content: 續原教論, id: KR6q0222_J_2b-mulu-6, level: '1'}
-  - {type: 其他, offset: 2902, content: 太宗文皇帝, id: KR6q0222_J_2b-mulu-7, level: '1'}
-  - {type: 其他, offset: 4175, content: 神宗顯皇帝, id: KR6q0222_J_2b-mulu-8, level: '1'}
-  - {type: 其他, offset: 4228, content: 尚直尚理編, id: KR6q0222_J_2b-mulu-9, level: '1'}
-  - {type: 其他, offset: 10944, content: 李卓吾, id: KR6q0222_J_2b-mulu-10, level: '1'}
-  - {type: 其他, offset: 11207, content: 附簡諸宰輔敘佛教隆替狀, id: KR6q0222_J_2b-mulu-11, level: '1'}
-  - {type: 其他, offset: 15117, content: 三報論, id: KR6q0222_J_2b-mulu-12, level: '1'}
-  - {type: 其他, offset: 16137, content: 三報證驗, id: KR6q0222_J_2b-mulu-13, level: '1'}
+  - {type: 'cbeta:mulu', offset: 14, content: 明太祖高皇帝, id: KR6q0222_J_2b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 287, content: 遊寺記, id: KR6q0222_J_2b-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 631, content: 祭寶誌禪師文, id: KR6q0222_J_2b-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 745, content: 維摩居士讚, id: KR6q0222_J_2b-mulu-4, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 778, content: 禪海羅漢讚, id: KR6q0222_J_2b-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2430, content: 續原教論, id: KR6q0222_J_2b-mulu-6, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2902, content: 太宗文皇帝, id: KR6q0222_J_2b-mulu-7, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4175, content: 神宗顯皇帝, id: KR6q0222_J_2b-mulu-8, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4228, content: 尚直尚理編, id: KR6q0222_J_2b-mulu-9, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10944, content: 李卓吾, id: KR6q0222_J_2b-mulu-10, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11207, content: 附簡諸宰輔敘佛教隆替狀, id: KR6q0222_J_2b-mulu-11, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 15117, content: 三報論, id: KR6q0222_J_2b-mulu-12, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 16137, content: 三報證驗, id: KR6q0222_J_2b-mulu-13, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 19690, content: 解惑編卷下之下, id: KR6q0222_J_003-juan-end, juan_n: '003', jhead: 解惑編卷下之下}
 metadata:
   title: 解惑篇
@@ -30,4 +30,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J35/J35nB325.xml
     old_id: J35nB325
-hash: sha256:8940c350a7db02bc2c00bdf758a451444a38e25aa7abd70cb461bb17a7d9a182
+hash: sha256:890dc1f2577f8ff6670ef8d74bb6f4f972105c27225f9a8336d89476c9ff20fc

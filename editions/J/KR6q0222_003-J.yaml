@@ -8,43 +8,43 @@ body:
   hash: sha256:1a5397df76a4f5acf7ccb45b1fe9db504635be19bed1b6293287cc302b66c711
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 解惑編卷上之下, id: KR6q0222_J_1b-juan-start, juan_n: 1b, jhead: 解惑編卷上之下}
-  - {type: 其他, offset: 14, content: 中宗, id: KR6q0222_J_1b-mulu-1, level: '1'}
-  - {type: 其他, offset: 279, content: 玄宗, id: KR6q0222_J_1b-mulu-2, level: '1'}
-  - {type: 其他, offset: 961, content: 肅宗, id: KR6q0222_J_1b-mulu-3, level: '1'}
-  - {type: 其他, offset: 1061, content: 代宗, id: KR6q0222_J_1b-mulu-4, level: '1'}
-  - {type: 其他, offset: 1885, content: 德宗, id: KR6q0222_J_1b-mulu-5, level: '1'}
-  - {type: 其他, offset: 2296, content: 憲宗, id: KR6q0222_J_1b-mulu-6, level: '1'}
-  - {type: 其他, offset: 4350, content: 穆宗, id: KR6q0222_J_1b-mulu-7, level: '1'}
-  - {type: 其他, offset: 4578, content: 宣宗, id: KR6q0222_J_1b-mulu-8, level: '1'}
-  - {type: 其他, offset: 4751, content: 懿宗, id: KR6q0222_J_1b-mulu-9, level: '1'}
-  - {type: 其他, offset: 5877, content: 內德論, id: KR6q0222_J_1b-mulu-10, level: '1'}
-  - {type: 其他, offset: 6734, content: 虞世南, id: KR6q0222_J_1b-mulu-11, level: '1'}
-  - {type: 其他, offset: 7378, content: 吳道子, id: KR6q0222_J_1b-mulu-12, level: '1'}
-  - {type: 其他, offset: 7440, content: 張仲素, id: KR6q0222_J_1b-mulu-13, level: '1'}
-  - {type: 其他, offset: 7544, content: 魯山令, id: KR6q0222_J_1b-mulu-14, level: '1'}
-  - {type: 其他, offset: 7980, content: 孟簡答韓書, id: KR6q0222_J_1b-mulu-15, level: '1'}
-  - {type: 其他, offset: 8289, content: 柳宗元, id: KR6q0222_J_1b-mulu-16, level: '1'}
-  - {type: 其他, offset: 8611, content: 李翱, id: KR6q0222_J_1b-mulu-17, level: '1'}
-  - {type: 其他, offset: 8877, content: 庾承宣, id: KR6q0222_J_1b-mulu-18, level: '1'}
-  - {type: 其他, offset: 9141, content: 裴休丞相, id: KR6q0222_J_1b-mulu-19, level: '1'}
-  - {type: 其他, offset: 9603, content: 李商隱, id: KR6q0222_J_1b-mulu-20, level: '1'}
-  - {type: 其他, offset: 9696, content: 非韓篇, id: KR6q0222_J_1b-mulu-21, level: '1'}
-  - {type: 其他, offset: 11898, content: 吳越王, id: KR6q0222_J_1b-mulu-22, level: '1'}
-  - {type: 其他, offset: 12031, content: 趙王鎔, id: KR6q0222_J_1b-mulu-23, level: '1'}
-  - {type: 其他, offset: 12541, content: 宋太祖, id: KR6q0222_J_1b-mulu-24, level: '1'}
-  - {type: 其他, offset: 13052, content: 太宗, id: KR6q0222_J_1b-mulu-25, level: '1'}
-  - {type: 其他, offset: 13281, content: 真宗, id: KR6q0222_J_1b-mulu-26, level: '1'}
-  - {type: 其他, offset: 13427, content: 仁宗, id: KR6q0222_J_1b-mulu-27, level: '1'}
-  - {type: 其他, offset: 13550, content: 英宗, id: KR6q0222_J_1b-mulu-28, level: '1'}
-  - {type: 其他, offset: 13788, content: 徽宗, id: KR6q0222_J_1b-mulu-29, level: '1'}
-  - {type: 其他, offset: 13937, content: 孝宗, id: KR6q0222_J_1b-mulu-30, level: '1'}
-  - {type: 其他, offset: 14769, content: 呂蒙正, id: KR6q0222_J_1b-mulu-31, level: '1'}
-  - {type: 其他, offset: 15017, content: 楊億, id: KR6q0222_J_1b-mulu-32, level: '1'}
-  - {type: 其他, offset: 15906, content: 王安石, id: KR6q0222_J_1b-mulu-33, level: '1'}
-  - {type: 其他, offset: 16244, content: 司馬光, id: KR6q0222_J_1b-mulu-34, level: '1'}
-  - {type: 其他, offset: 17187, content: 學士李屏山, id: KR6q0222_J_1b-mulu-35, level: '1'}
+  - {type: 'cbeta:mulu', offset: 14, content: 中宗, id: KR6q0222_J_1b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 279, content: 玄宗, id: KR6q0222_J_1b-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 961, content: 肅宗, id: KR6q0222_J_1b-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1061, content: 代宗, id: KR6q0222_J_1b-mulu-4, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1885, content: 德宗, id: KR6q0222_J_1b-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2296, content: 憲宗, id: KR6q0222_J_1b-mulu-6, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4350, content: 穆宗, id: KR6q0222_J_1b-mulu-7, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4578, content: 宣宗, id: KR6q0222_J_1b-mulu-8, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4751, content: 懿宗, id: KR6q0222_J_1b-mulu-9, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5877, content: 內德論, id: KR6q0222_J_1b-mulu-10, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6734, content: 虞世南, id: KR6q0222_J_1b-mulu-11, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7378, content: 吳道子, id: KR6q0222_J_1b-mulu-12, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7440, content: 張仲素, id: KR6q0222_J_1b-mulu-13, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7544, content: 魯山令, id: KR6q0222_J_1b-mulu-14, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7980, content: 孟簡答韓書, id: KR6q0222_J_1b-mulu-15, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8289, content: 柳宗元, id: KR6q0222_J_1b-mulu-16, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8611, content: 李翱, id: KR6q0222_J_1b-mulu-17, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8877, content: 庾承宣, id: KR6q0222_J_1b-mulu-18, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9141, content: 裴休丞相, id: KR6q0222_J_1b-mulu-19, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9603, content: 李商隱, id: KR6q0222_J_1b-mulu-20, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9696, content: 非韓篇, id: KR6q0222_J_1b-mulu-21, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11898, content: 吳越王, id: KR6q0222_J_1b-mulu-22, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12031, content: 趙王鎔, id: KR6q0222_J_1b-mulu-23, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12541, content: 宋太祖, id: KR6q0222_J_1b-mulu-24, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13052, content: 太宗, id: KR6q0222_J_1b-mulu-25, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13281, content: 真宗, id: KR6q0222_J_1b-mulu-26, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13427, content: 仁宗, id: KR6q0222_J_1b-mulu-27, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13550, content: 英宗, id: KR6q0222_J_1b-mulu-28, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13788, content: 徽宗, id: KR6q0222_J_1b-mulu-29, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13937, content: 孝宗, id: KR6q0222_J_1b-mulu-30, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 14769, content: 呂蒙正, id: KR6q0222_J_1b-mulu-31, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 15017, content: 楊億, id: KR6q0222_J_1b-mulu-32, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 15906, content: 王安石, id: KR6q0222_J_1b-mulu-33, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 16244, content: 司馬光, id: KR6q0222_J_1b-mulu-34, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 17187, content: 學士李屏山, id: KR6q0222_J_1b-mulu-35, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 18652, content: 解惑編卷上之下, id: KR6q0222_J_1b-juan-end, juan_n: 1b, jhead: 解惑編卷上之下}
-  - {type: 卷, offset: 19320, content: 卷下之上, id: KR6q0222_J_1b-mulu-36, 'n': 2a}
+  - {type: 'cbeta:mulu', offset: 19320, content: 卷下之上, id: KR6q0222_J_1b-mulu-36, 'n': 2a, mulu_type: 卷}
 metadata:
   title: 解惑篇
   edition:
@@ -53,4 +53,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J35/J35nB325.xml
     old_id: J35nB325
-hash: sha256:bc7086db2cd6fa0ff013b1b8bcfebf198deabca146ec1e28dd03655686ead4f9
+hash: sha256:84758e25d84ab88a972a88dbd6a185164d848b9c56ebc380e430f0d1fc2b82d2

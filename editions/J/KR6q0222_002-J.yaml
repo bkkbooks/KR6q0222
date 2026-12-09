@@ -8,36 +8,36 @@ body:
   hash: sha256:26ccfd84f2e56b10d158e1bc291850b7903303709219b506efeeb65569b314e3
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 解惑編卷上之上, id: KR6q0222_J_1a-juan-start, juan_n: 1a, jhead: 解惑編卷上之上}
-  - {type: 其他, offset: 14, content: 吳太宰嚭, id: KR6q0222_J_1a-mulu-1, level: '1'}
-  - {type: 其他, offset: 308, content: 釋迦如來降誕, id: KR6q0222_J_1a-mulu-2, level: '1'}
-  - {type: 其他, offset: 785, content: 釋迦如來滅度, id: KR6q0222_J_1a-mulu-3, level: '1'}
-  - {type: 其他, offset: 1188, content: 法流震旦, id: KR6q0222_J_1a-mulu-4, level: '1'}
-  - {type: 其他, offset: 2979, content: 漢桓帝, id: KR6q0222_J_1a-mulu-5, level: '1'}
-  - {type: 其他, offset: 3247, content: 楚王, id: KR6q0222_J_1a-mulu-6, level: '1'}
-  - {type: 其他, offset: 3359, content: 理惑論, id: KR6q0222_J_1a-mulu-7, level: '1'}
-  - {type: 其他, offset: 4837, content: 曹植, id: KR6q0222_J_1a-mulu-8, level: '1'}
-  - {type: 其他, offset: 4922, content: 闞澤, id: KR6q0222_J_1a-mulu-9, level: '1'}
-  - {type: 其他, offset: 5143, content: 東晉袁宏, id: KR6q0222_J_1a-mulu-10, level: '1'}
-  - {type: 其他, offset: 5290, content: 孫綽, id: KR6q0222_J_1a-mulu-11, level: '1'}
-  - {type: 其他, offset: 5662, content: 略錄, id: KR6q0222_J_1a-mulu-12, level: '1'}
-  - {type: 其他, offset: 7273, content: 何尚之, id: KR6q0222_J_1a-mulu-13, level: '1'}
-  - {type: 其他, offset: 7608, content: 范泰, id: KR6q0222_J_1a-mulu-14, level: '1'}
-  - {type: 其他, offset: 7716, content: 北魏孝文帝, id: KR6q0222_J_1a-mulu-15, level: '1'}
-  - {type: 其他, offset: 8199, content: 南齊高帝, id: KR6q0222_J_1a-mulu-16, level: '1'}
-  - {type: 其他, offset: 8253, content: 蕭子良, id: KR6q0222_J_1a-mulu-17, level: '1'}
-  - {type: 其他, offset: 8379, content: 梁武帝, id: KR6q0222_J_1a-mulu-18, level: '1'}
-  - {type: 其他, offset: 9624, content: 梁昭明, id: KR6q0222_J_1a-mulu-19, level: '1'}
-  - {type: 其他, offset: 9691, content: 沈約, id: KR6q0222_J_1a-mulu-20, level: '1'}
-  - {type: 其他, offset: 9803, content: 家訓歸心篇, id: KR6q0222_J_1a-mulu-21, level: '1'}
-  - {type: 其他, offset: 10203, content: 陳武帝, id: KR6q0222_J_1a-mulu-22, level: '1'}
-  - {type: 其他, offset: 10352, content: 文帝, id: KR6q0222_J_1a-mulu-23, level: '1'}
-  - {type: 其他, offset: 10758, content: 隋高祖, id: KR6q0222_J_1a-mulu-24, level: '1'}
-  - {type: 其他, offset: 12195, content: 王通, id: KR6q0222_J_1a-mulu-25, level: '1'}
-  - {type: 其他, offset: 12355, content: 李士謙喻報說, id: KR6q0222_J_1a-mulu-26, level: '1'}
-  - {type: 其他, offset: 12801, content: 楊素, id: KR6q0222_J_1a-mulu-27, level: '1'}
-  - {type: 其他, offset: 12918, content: 唐高祖, id: KR6q0222_J_1a-mulu-28, level: '1'}
-  - {type: 其他, offset: 12980, content: 太宗, id: KR6q0222_J_1a-mulu-29, level: '1'}
-  - {type: 其他, offset: 15557, content: 高宗, id: KR6q0222_J_1a-mulu-30, level: '1'}
+  - {type: 'cbeta:mulu', offset: 14, content: 吳太宰嚭, id: KR6q0222_J_1a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 308, content: 釋迦如來降誕, id: KR6q0222_J_1a-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 785, content: 釋迦如來滅度, id: KR6q0222_J_1a-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1188, content: 法流震旦, id: KR6q0222_J_1a-mulu-4, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2979, content: 漢桓帝, id: KR6q0222_J_1a-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3247, content: 楚王, id: KR6q0222_J_1a-mulu-6, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3359, content: 理惑論, id: KR6q0222_J_1a-mulu-7, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4837, content: 曹植, id: KR6q0222_J_1a-mulu-8, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4922, content: 闞澤, id: KR6q0222_J_1a-mulu-9, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5143, content: 東晉袁宏, id: KR6q0222_J_1a-mulu-10, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5290, content: 孫綽, id: KR6q0222_J_1a-mulu-11, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5662, content: 略錄, id: KR6q0222_J_1a-mulu-12, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7273, content: 何尚之, id: KR6q0222_J_1a-mulu-13, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7608, content: 范泰, id: KR6q0222_J_1a-mulu-14, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7716, content: 北魏孝文帝, id: KR6q0222_J_1a-mulu-15, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8199, content: 南齊高帝, id: KR6q0222_J_1a-mulu-16, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8253, content: 蕭子良, id: KR6q0222_J_1a-mulu-17, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8379, content: 梁武帝, id: KR6q0222_J_1a-mulu-18, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9624, content: 梁昭明, id: KR6q0222_J_1a-mulu-19, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9691, content: 沈約, id: KR6q0222_J_1a-mulu-20, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9803, content: 家訓歸心篇, id: KR6q0222_J_1a-mulu-21, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10203, content: 陳武帝, id: KR6q0222_J_1a-mulu-22, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10352, content: 文帝, id: KR6q0222_J_1a-mulu-23, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10758, content: 隋高祖, id: KR6q0222_J_1a-mulu-24, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12195, content: 王通, id: KR6q0222_J_1a-mulu-25, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12355, content: 李士謙喻報說, id: KR6q0222_J_1a-mulu-26, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12801, content: 楊素, id: KR6q0222_J_1a-mulu-27, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12918, content: 唐高祖, id: KR6q0222_J_1a-mulu-28, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12980, content: 太宗, id: KR6q0222_J_1a-mulu-29, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 15557, content: 高宗, id: KR6q0222_J_1a-mulu-30, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 16103, content: 解惑編卷上之上, id: KR6q0222_J_1a-juan-end, juan_n: 1a, jhead: 解惑編卷上之上}
 metadata:
   title: 解惑篇
@@ -47,4 +47,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/J/J35/J35nB325.xml
     old_id: J35nB325
-hash: sha256:f05d350a790e0764f2f6b30bc75bcf0a9e21f40d42c470439df27f2026498609
+hash: sha256:0a4ef66e77241eb0906ec367139c8a6bd926a447715200ee415bd975c6b76d35
